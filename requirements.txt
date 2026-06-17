@@ -1,0 +1,7 @@
+Flask>=2.0
+requests
+supabase
+PyJWT
+python-dotenv
+Pillow
+flask-cors
